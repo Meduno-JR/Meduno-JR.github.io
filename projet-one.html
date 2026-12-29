@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet One | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .one-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .one-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .one-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.2;
+    }
+
+    .one-page p,
+    .one-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .one-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .one-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .one-section {
+      padding: 35px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .one-section h2 {
+      margin: 0 0 22px;
+      font-size: 27px;
+    }
+
+    .one-section li {
+      margin-bottom: 12px;
+    }
+
+    .one-grille {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .one-carte {
+      padding: 25px;
+      background: #111111;
+      border: 1px solid #ff303025;
+      border-radius: 14px;
+    }
+
+    .one-carte h3 {
+      margin: 0 0 14px;
+      color: #ff7575;
+      font-size: 21px;
+    }
+
+    .one-carte p {
+      margin: 0;
+    }
+
+    .one-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+
+    @media (max-width: 760px) {
+      .one-grille {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a href="e5.html">E5</a>
+      <a class="actif"
+         href="projet-one.html"
+         aria-current="page">
+        Projet One — 2025–2026
+      </a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="one-page">
+
+    <section class="one-intro" aria-labelledby="titre-one">
+      <span class="numero">PROJET ONE / 2025–2026</span>
+
+      <h1 id="titre-one">
+        Une infrastructure virtualisée pour une PME
+      </h1>
+
+      <p>
+        Projet individuel réalisé dans le cadre du BTS SIO
+        option SISR. L’objectif est de concevoir une
+        infrastructure pour une PME de 90 salariés,
+        avec une gestion centralisée des identités,
+        des ressources partagées et un accès distant.
+      </p>
+
+      <ul class="one-tags" aria-label="Technologies du projet">
+        <li>Proxmox VE</li>
+        <li>pfSense</li>
+        <li>Windows Server 2022</li>
+        <li>Debian et Samba</li>
+        <li>OpenVPN</li>
+        <li>Wireshark</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="Documents/Projet-One.odp"
+         download>
+        Télécharger la présentation
+      </a>
+    </section>
+
+    <section class="one-section" aria-labelledby="one-besoins">
+      <h2 id="one-besoins">Les besoins du projet</h2>
+
+      <ul>
+        <li>
+          Centraliser les comptes et l’authentification
+          avec Active Directory.
+        </li>
+        <li>
+          Organiser les accès aux fichiers selon
+          les services et les groupes.
+        </li>
+        <li>
+          Préparer un accès distant chiffré
+          pour les utilisateurs en mobilité.
+        </li>
+        <li>
+          Séparer les réseaux et contrôler leurs échanges.
+        </li>
+        <li>
+          Prévoir la sauvegarde des données
+          et des configurations.
+        </li>
+      </ul>
+    </section>
+
+    <section class="one-section" aria-labelledby="one-architecture">
+      <h2 id="one-architecture">L’architecture retenue</h2>
+
+      <div class="one-grille">
+        <article class="one-carte">
+          <h3>Proxmox VE</h3>
+          <p>
+            Hébergement des machines virtuelles et gestion
+            des ressources depuis l’interface web
+            de l’hyperviseur.
+          </p>
+        </article>
+
+        <article class="one-carte">
+          <h3>pfSense</h3>
+          <p>
+            Filtrage des communications, routage,
+            traduction d’adresses et configuration
+            des accès VPN.
+          </p>
+        </article>
+
+        <article class="one-carte">
+          <h3>Windows Server 2022</h3>
+          <p>
+            Gestion de l’annuaire Active Directory,
+            des comptes utilisateurs, du DNS,
+            du DHCP et des stratégies de groupe.
+          </p>
+        </article>
+
+        <article class="one-carte">
+          <h3>Debian et Samba</h3>
+          <p>
+            Serveur de fichiers prévu pour proposer
+            des dossiers partagés aux différents services.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="one-section" aria-labelledby="one-realisation">
+      <h2 id="one-realisation">Mise en œuvre présentée</h2>
+
+      <ol>
+        <li>
+          Installation de Proxmox VE sur une machine physique
+          et préparation de l’environnement virtualisé.
+        </li>
+        <li>
+          Installation de pfSense dans une machine virtuelle
+          et configuration des interfaces réseau.
+        </li>
+        <li>
+          Déploiement d’Active Directory,
+          création d’une forêt et de comptes utilisateurs.
+        </li>
+        <li>
+          Configuration des services réseau
+          et des stratégies de groupe.
+        </li>
+        <li>
+          Configuration d’une DMZ et des règles
+          de filtrage associées.
+        </li>
+        <li>
+          Configuration du NAT et d’une redirection de port.
+        </li>
+        <li>
+          Création des certificats et configuration
+          du serveur OpenVPN et des règles d’accès.
+        </li>
+      </ol>
+    </section>
+
+    <section class="one-section" aria-labelledby="one-securite">
+      <h2 id="one-securite">Segmentation et contrôle des accès</h2>
+
+      <p>
+        Le projet prévoit une séparation des réseaux
+        utilisateurs, d’administration et de serveurs.
+        La DMZ accueille les services à exposer,
+        avec un filtrage des échanges vers le réseau interne.
+      </p>
+
+      <p>
+        La présentation détaille des règles LAN et DMZ,
+        ainsi qu’une redirection de port pour l’accès
+        à un service web. Les autorisations doivent être
+        vérifiées dans les deux sens et selon
+        l’ordre des règles du pare-feu.
+      </p>
+
+      <p>
+        OpenVPN fournit le point d’entrée prévu
+        pour les connexions à distance.
+        Les certificats participent à l’authentification
+        du serveur et des utilisateurs.
+      </p>
+    </section>
+
+    <section class="one-section" aria-labelledby="one-analyse">
+      <h2 id="one-analyse">Analyse réseau avec Wireshark</h2>
+
+      <p>
+        Une partie du travail porte sur l’observation
+        du processus d’attribution d’une adresse IP :
+        DHCP Discover, Offer, Request et ACK.
+      </p>
+
+      <p>
+        Cette analyse permet d’identifier les échanges
+        entre le client et le serveur, ainsi que les adresses
+        IP et MAC présentes dans les captures.
+      </p>
+    </section>
+
+    <section class="one-section" aria-labelledby="one-sauvegardes">
+      <h2 id="one-sauvegardes">Organisation des sauvegardes</h2>
+
+      <p>
+        Le plan présenté couvre les fichiers,
+        le contrôleur de domaine et la configuration pfSense.
+        Il prévoit une sauvegarde complète hebdomadaire
+        et des sauvegardes incrémentielles quotidiennes.
+      </p>
+
+      <p>
+        La validation de cette organisation passe aussi
+        par des essais de restauration et une vérification
+        de la disponibilité des copies.
+      </p>
+    </section>
+
+    <section class="one-section" aria-labelledby="one-competences">
+      <h2 id="one-competences">Compétences mobilisées</h2>
+
+      <ul>
+        <li>Concevoir une architecture réseau virtualisée.</li>
+        <li>Installer et administrer des machines virtuelles.</li>
+        <li>Configurer un pare-feu et des accès distants.</li>
+        <li>Administrer des identités et des services Windows.</li>
+        <li>Analyser des échanges réseau avec Wireshark.</li>
+        <li>Préparer une stratégie de sauvegarde.</li>
+        <li>Documenter et présenter les choix techniques.</li>
+      </ul>
+    </section>
+
+    <section class="one-section" aria-labelledby="one-bilan">
+      <h2 id="one-bilan">Bilan</h2>
+
+      <p>
+        Projet One rassemble plusieurs composants
+        d’une infrastructure d’entreprise dans un même
+        environnement pédagogique.
+      </p>
+
+      <p>
+        Il m’a permis de travailler sur leur articulation :
+        hébergement des systèmes, gestion des identités,
+        communication réseau et contrôle des accès.
+        La présentation rassemble les besoins,
+        les choix techniques et les configurations.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>

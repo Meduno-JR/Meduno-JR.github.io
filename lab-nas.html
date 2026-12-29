@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LAB-NAS | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .nas-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .nas-retour {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #ff6565;
+      font-size: 15px;
+    }
+
+    .nas-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .nas-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+    }
+
+    .nas-page p,
+    .nas-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .nas-intro > p {
+      max-width: 750px;
+    }
+
+    .nas-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .nas-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .nas-section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .nas-section h2 {
+      margin: 0 0 18px;
+      font-size: 25px;
+    }
+
+    .nas-section li {
+      margin-bottom: 10px;
+    }
+
+    .nas-limite {
+      padding: 18px 22px;
+      border-left: 3px solid #ff4545;
+      background: #181010;
+    }
+
+    .nas-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a class="actif" href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One — 2025–2026</a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="nas-page">
+    <a class="nas-retour" href="e5.html">
+      Retour aux projets E5
+    </a>
+
+    <section class="nas-intro" aria-labelledby="titre-nas">
+      <span class="numero">E5 / STOCKAGE ET VIRTUALISATION</span>
+      <h1 id="titre-nas">LAB-NAS</h1>
+
+      <p>
+        Mise en place d’un serveur NAS virtualisé pour
+        centraliser le stockage, avec installation de DSM 7.1
+        et configuration d’un groupe de stockage en RAID 0.
+      </p>
+
+      <ul class="nas-tags" aria-label="Technologies du projet">
+        <li>VMware Workstation</li>
+        <li>DSM 7.1</li>
+        <li>NAS</li>
+        <li>RAID 0</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="documents/LAB-NAS.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Consulter le rapport PDF
+      </a>
+    </section>
+
+    <section class="nas-section" aria-labelledby="nas-contexte">
+      <h2 id="nas-contexte">Contexte et besoins</h2>
+      <p>
+        Le projet répond à un besoin de centralisation des
+        données : les fichiers sont dispersés sur plusieurs
+        postes et les échanges reposent sur des transferts
+        manuels. L’objectif est de préparer un espace de
+        stockage commun, administrable depuis le réseau local.
+      </p>
+    </section>
+
+    <section class="nas-section" aria-labelledby="nas-realisation">
+      <h2 id="nas-realisation">Ce que j’ai réalisé</h2>
+      <ol>
+        <li>
+          Préparation de la machine virtuelle dans
+          VMware Workstation.
+        </li>
+        <li>
+          Construction du chargeur de démarrage nécessaire
+          à l’installation de DSM.
+        </li>
+        <li>
+          Installation et initialisation de DSM 7.1.
+        </li>
+        <li>
+          Accès à l’interface d’administration et découverte
+          des services du NAS.
+        </li>
+        <li>
+          Sélection des disques et création d’un groupe
+          de stockage en RAID 0.
+        </li>
+        <li>
+          Configuration du volume et vérification de
+          l’état du système dans DSM.
+        </li>
+      </ol>
+    </section>
+
+    <section class="nas-section" aria-labelledby="nas-resultat">
+      <h2 id="nas-resultat">Résultat et validation</h2>
+      <p>
+        Les captures du rapport présentent les étapes de
+        configuration du stockage et l’accès au bureau DSM.
+        Le tableau de bord final affiche un état système sain.
+      </p>
+      <p>
+        Le partage SMB, la création d’un utilisateur et les
+        essais depuis un poste Windows figurent parmi les
+        objectifs du cahier des charges. Leur validation
+        n’est pas illustrée dans ce rapport.
+      </p>
+    </section>
+
+    <section class="nas-section" aria-labelledby="nas-competences">
+      <h2 id="nas-competences">Compétences mobilisées</h2>
+      <ul>
+        <li>Configurer un environnement virtualisé.</li>
+        <li>Installer et administrer un système NAS.</li>
+        <li>Configurer un groupe de stockage et un volume.</li>
+        <li>Contrôler l’état du système.</li>
+        <li>Documenter une procédure avec des captures.</li>
+      </ul>
+    </section>
+
+    <section class="nas-section" aria-labelledby="nas-bilan">
+      <h2 id="nas-bilan">Bilan et pistes d’amélioration</h2>
+      <p>
+        Ce laboratoire m’a permis de travailler sur la
+        virtualisation d’un NAS et la configuration du
+        stockage depuis une interface d’administration.
+      </p>
+
+      <div class="nas-limite">
+        <p>
+          Le RAID 0 ne fournit aucune redondance :
+          la panne d’un disque peut entraîner la perte
+          de l’ensemble des données du groupe.
+          Il ne remplace pas une sauvegarde.
+        </p>
+      </div>
+
+      <p>
+        Pour prolonger ce projet, les prochaines étapes
+        seraient de documenter les accès SMB, de vérifier
+        les permissions et de mettre en place une sauvegarde
+        adaptée.
+      </p>
+    </section>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>
+<a class="bouton secondaire" href="lab-nas.html">
+  Découvrir le projet
+</a>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active Directory et GPO | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .gpo-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .gpo-retour {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #ff6565;
+    }
+
+    .gpo-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .gpo-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.2;
+    }
+
+    .gpo-page p,
+    .gpo-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .gpo-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .gpo-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .gpo-section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .gpo-section h2 {
+      margin: 0 0 18px;
+      font-size: 25px;
+    }
+
+    .gpo-section li {
+      margin-bottom: 12px;
+    }
+
+    .gpo-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a class="actif" href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One — 2025–2026</a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="gpo-page">
+    <a class="gpo-retour" href="e5.html">
+      Retour aux projets E5
+    </a>
+
+    <section class="gpo-intro" aria-labelledby="titre-gpo">
+      <span class="numero">E5 / ADMINISTRATION — 2024–2025</span>
+      <h1 id="titre-gpo">Active Directory et GPO</h1>
+
+      <p>
+        Déploiement d’un environnement Windows Server 2022
+        pour centraliser les comptes, organiser les utilisateurs
+        et automatiser la configuration des postes
+        à l’aide de stratégies de groupe.
+      </p>
+
+      <ul class="gpo-tags" aria-label="Technologies du projet">
+        <li>Windows Server 2022</li>
+        <li>VMware</li>
+        <li>Active Directory</li>
+        <li>GPO</li>
+        <li>DNS et DHCP</li>
+        <li>Firefox ESR</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="Documents/E5-AD-GPO.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Consulter le rapport PDF
+      </a>
+    </section>
+
+    <section class="gpo-section" aria-labelledby="gpo-contexte">
+      <h2 id="gpo-contexte">Contexte et besoins</h2>
+      <p>
+        L’environnement initial repose sur des postes
+        en groupe de travail, administrés individuellement.
+        La gestion locale des comptes et des paramètres
+        complique la maintenance et l’application
+        d’une configuration commune.
+      </p>
+      <p>
+        Le projet vise à centraliser les identités
+        et à appliquer des paramètres aux utilisateurs
+        et aux ordinateurs depuis Active Directory.
+      </p>
+    </section>
+
+    <section class="gpo-section" aria-labelledby="gpo-infrastructure">
+      <h2 id="gpo-infrastructure">Préparation de l’infrastructure</h2>
+      <ol>
+        <li>
+          Installation de Windows Server 2022
+          dans une machine virtuelle VMware.
+        </li>
+        <li>
+          Installation de VMware Tools et configuration
+          d’une adresse IP fixe.
+        </li>
+        <li>
+          Installation du rôle AD DS et promotion
+          du serveur en contrôleur de domaine.
+        </li>
+        <li>
+          Configuration des services DNS et DHCP.
+        </li>
+        <li>
+          Intégration d’un poste client au domaine,
+          telle que décrite dans le bilan du rapport.
+        </li>
+      </ol>
+    </section>
+
+    <section class="gpo-section" aria-labelledby="gpo-identites">
+      <h2 id="gpo-identites">Utilisateurs, groupes et organisation</h2>
+      <p>
+        L’annuaire est organisé en unités d’organisation
+        correspondant aux services Administration,
+        Comptabilité, Ressources humaines et Marketing.
+      </p>
+      <p>
+        Des comptes utilisateurs et des groupes de sécurité
+        sont créés pour organiser les identités et gérer
+        les autorisations sur les ressources partagées.
+      </p>
+    </section>
+
+    <section class="gpo-section" aria-labelledby="gpo-deploiement">
+      <h2 id="gpo-deploiement">Stratégies de groupe mises en place</h2>
+      <ul>
+        <li>
+          Mappage automatique d’un lecteur réseau pour
+          rendre un dossier partagé accessible
+          depuis l’Explorateur de fichiers.
+        </li>
+        <li>
+          Déploiement de Firefox ESR à l’aide
+          d’une stratégie d’installation de logiciels.
+        </li>
+      </ul>
+      <p>
+        Les captures présentent la configuration des GPO,
+        le lecteur réseau visible sur le poste client
+        et Firefox présent sur le bureau.
+      </p>
+    </section>
+
+    <section class="gpo-section" aria-labelledby="gpo-forets">
+      <h2 id="gpo-forets">Approbation entre forêts</h2>
+      <p>
+        Le projet comprend également la configuration
+        d’une relation d’approbation entre deux forêts
+        Active Directory.
+      </p>
+      <p>
+        Le rapport illustre une configuration DNS
+        avec une zone de stub et les relations d’approbation
+        visibles dans les propriétés des domaines.
+      </p>
+    </section>
+
+    <section class="gpo-section" aria-labelledby="gpo-competences">
+      <h2 id="gpo-competences">Compétences mobilisées</h2>
+      <ul>
+        <li>Déployer un environnement Windows Server virtualisé.</li>
+        <li>Administrer les identités dans Active Directory.</li>
+        <li>Organiser un annuaire avec des unités d’organisation.</li>
+        <li>Gérer des groupes et des permissions.</li>
+        <li>Configurer et lier des stratégies de groupe.</li>
+        <li>Automatiser le mappage d’un lecteur réseau.</li>
+        <li>Déployer un logiciel par GPO.</li>
+        <li>Configurer une approbation entre forêts.</li>
+      </ul>
+    </section>
+
+    <section class="gpo-section" aria-labelledby="gpo-bilan">
+      <h2 id="gpo-bilan">Bilan</h2>
+      <p>
+        Ce projet m’a permis de relier la gestion
+        des identités à la configuration des postes clients.
+        Les GPO facilitent l’administration en appliquant
+        des paramètres communs depuis un point central.
+      </p>
+      <p>
+        Le lecteur réseau et le déploiement de Firefox ESR
+        illustrent concrètement l’utilisation
+        des stratégies de groupe dans cet environnement.
+      </p>
+    </section>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>

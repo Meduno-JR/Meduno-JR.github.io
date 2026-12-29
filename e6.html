@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E6 | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .page-e6 {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 24px;
+    }
+
+    .page-e6 h1 {
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+
+    .page-e6 p {
+      color: #c4c4c4;
+      line-height: 1.7;
+    }
+
+    .fiches-e6 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      margin-top: 35px;
+    }
+
+    .fiche-e6 {
+      padding: 28px;
+      border: 1px solid #562020;
+      border-radius: 18px;
+      background: #111;
+      color: #fff;
+    }
+
+    .fiche-e6 h2 {
+      margin-bottom: 16px;
+      font-size: 25px;
+    }
+
+    .lien-e6 {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 13px 22px;
+      background: #ff1b1b;
+      border-radius: 30px;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .lien-e6:hover {
+      background: #d91010;
+    }
+
+    .lien-e6:focus-visible {
+      outline: 3px solid white;
+      outline-offset: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One</a>
+      <a href="veille.html">Veille technologique</a>
+      <a class="actif" href="e6.html" aria-current="page">E6</a>
+    </nav>
+  </header>
+
+  <main class="page-e6">
+    <h1>Mes réalisations E6</h1>
+    <p>Administration des systèmes et des réseaux — BTS SIO SISR.</p>
+
+    <div class="fiches-e6">
+      <article class="fiche-e6">
+        <h2>Infrastructure Active Directory</h2>
+
+        <p>
+          Installation d’un contrôleur de domaine, création des
+          utilisateurs et des groupes, configuration des GPO
+          et intégration des postes clients au domaine.
+        </p>
+
+        <a
+          class="lien-e6"
+          href="Documents/AD-DS.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Consulter la fiche AD DS (PDF)
+        </a>
+      </article>
+
+      <article class="fiche-e6">
+        <h2>Segmentation réseau avec VLAN</h2>
+
+        <p>
+          Configuration des VLAN sur des switchs Cisco,
+          attribution des ports et mise en place du routage
+          inter-VLAN dans Cisco Packet Tracer.
+        </p>
+
+        <a
+          class="lien-e6"
+          href="Documents/VLAN.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Consulter la fiche VLAN (PDF)
+        </a>
+      </article>
+    </div>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>

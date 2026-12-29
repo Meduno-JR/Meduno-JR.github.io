@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portail captif | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .captif-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .captif-retour {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #ff6565;
+    }
+
+    .captif-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .captif-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.2;
+    }
+
+    .captif-page p,
+    .captif-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .captif-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .captif-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .captif-section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .captif-section h2 {
+      margin: 0 0 18px;
+      font-size: 25px;
+    }
+
+    .captif-section li {
+      margin-bottom: 12px;
+    }
+
+    .captif-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a class="actif" href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One — 2025–2026</a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="captif-page">
+    <a class="captif-retour" href="e5.html">
+      Retour aux projets E5
+    </a>
+
+    <section class="captif-intro" aria-labelledby="titre-captif">
+      <span class="numero">E5 / CONTRÔLE DES ACCÈS RÉSEAU</span>
+      <h1 id="titre-captif">Portail captif sur pfSense</h1>
+
+      <p>
+        Mise en place d’une authentification préalable
+        à l’accès à Internet, avec gestion des utilisateurs
+        locaux et configuration de coupons temporaires.
+      </p>
+
+      <ul class="captif-tags" aria-label="Technologies du projet">
+        <li>pfSense</li>
+        <li>Portail captif</li>
+        <li>Interface LAN</li>
+        <li>Authentification locale</li>
+        <li>Coupons d’accès</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="Documents/E5-Portail-Captif.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Consulter le rapport PDF
+      </a>
+    </section>
+
+    <section class="captif-section" aria-labelledby="captif-contexte">
+      <h2 id="captif-contexte">Contexte et besoins</h2>
+
+      <p>
+        Le réseau fournit initialement un accès direct
+        à Internet, sans identification individuelle
+        des utilisateurs.
+      </p>
+
+      <p>
+        Le projet vise à contrôler cet accès en présentant
+        une page de connexion aux utilisateurs
+        et en administrant leurs autorisations depuis pfSense.
+      </p>
+    </section>
+
+    <section class="captif-section" aria-labelledby="captif-etapes">
+      <h2 id="captif-etapes">Ce que j’ai réalisé</h2>
+
+      <ol>
+        <li>
+          Création d’une zone de portail captif
+          associée à l’interface LAN.
+        </li>
+        <li>
+          Activation du service et sélection
+          de la base locale pour l’authentification.
+        </li>
+        <li>
+          Attribution du privilège de connexion
+          au portail captif à un utilisateur.
+        </li>
+        <li>
+          Vérification de l’affichage de la page
+          d’authentification depuis un poste client.
+        </li>
+        <li>
+          Configuration des coupons, génération des clés
+          et définition d’un rouleau de tickets d’accès.
+        </li>
+      </ol>
+    </section>
+
+    <section class="captif-section" aria-labelledby="captif-coupons">
+      <h2 id="captif-coupons">Gestion des accès temporaires</h2>
+
+      <p>
+        Les coupons permettent de proposer un accès temporaire
+        sans créer un compte individuel pour chaque visiteur.
+      </p>
+
+      <p>
+        Le rapport présente un rouleau configuré
+        pour générer 10 tickets, avec une durée
+        de 120 minutes par ticket après sa première utilisation.
+      </p>
+    </section>
+
+    <section class="captif-section" aria-labelledby="captif-resultat">
+      <h2 id="captif-resultat">Résultat documenté</h2>
+
+      <p>
+        Les captures illustrent la page d’authentification
+        pfSense, puis l’accès à une page Internet.
+        Elles montrent également les paramètres
+        de génération des coupons.
+      </p>
+
+      <p>
+        Pour compléter la validation, un test d’expiration
+        d’un coupon et la consultation des sessions
+        permettraient de documenter le contrôle
+        de la durée d’accès.
+      </p>
+    </section>
+
+    <section class="captif-section" aria-labelledby="captif-competences">
+      <h2 id="captif-competences">Compétences mobilisées</h2>
+
+      <ul>
+        <li>Configurer une zone de portail captif sur pfSense.</li>
+        <li>Associer le service à une interface réseau.</li>
+        <li>Gérer les droits d’authentification d’un utilisateur.</li>
+        <li>Configurer des coupons d’accès temporaires.</li>
+        <li>Vérifier le parcours de connexion d’un client.</li>
+        <li>Documenter les étapes et les résultats obtenus.</li>
+      </ul>
+    </section>
+
+    <section class="captif-section" aria-labelledby="captif-bilan">
+      <h2 id="captif-bilan">Bilan</h2>
+
+      <p>
+        Ce projet m’a permis de travailler sur le contrôle
+        de l’accès à Internet et sur deux modes
+        d’authentification : les comptes locaux
+        et les coupons temporaires.
+      </p>
+
+      <p>
+        Le portail facilite l’administration des accès.
+        Il complète les règles du pare-feu, sans remplacer
+        la segmentation du réseau ni le chiffrement
+        des communications.
+      </p>
+    </section>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projet scolaire | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .scolaire-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .scolaire-retour {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #ff6565;
+    }
+
+    .scolaire-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .scolaire-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.2;
+    }
+
+    .scolaire-page p,
+    .scolaire-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .scolaire-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .scolaire-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .scolaire-section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .scolaire-section h2 {
+      margin: 0 0 18px;
+      font-size: 25px;
+    }
+
+    .scolaire-section li {
+      margin-bottom: 12px;
+    }
+
+    .scolaire-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a class="actif" href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One — 2025–2026</a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="scolaire-page">
+    <a class="scolaire-retour" href="e5.html">
+      Retour aux projets E5
+    </a>
+
+    <section class="scolaire-intro" aria-labelledby="titre-scolaire">
+      <span class="numero">E5 / PROJET SCOLAIRE</span>
+
+      <h1 id="titre-scolaire">
+        Infrastructure Windows Server 2022
+      </h1>
+
+      <p>
+        Installation et configuration d’un environnement
+        Windows Server pour centraliser les identités,
+        administrer les services réseau et gérer
+        les ressources partagées.
+      </p>
+
+      <ul class="scolaire-tags" aria-label="Technologies du projet">
+        <li>Windows Server 2022</li>
+        <li>VMware</li>
+        <li>Active Directory</li>
+        <li>DNS et DHCP</li>
+        <li>GPO</li>
+        <li>IIS</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="Documents/Projet-Windows-Server-2022.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Consulter le rapport PDF
+      </a>
+    </section>
+
+    <section class="scolaire-section" aria-labelledby="scolaire-contexte">
+      <h2 id="scolaire-contexte">Contexte et objectifs</h2>
+
+      <p>
+        Le projet porte sur l’environnement de Tech Academy,
+        dont les postes fonctionnent initialement en groupe
+        de travail. Les comptes sont gérés localement
+        et aucun annuaire ne centralise leur administration.
+      </p>
+
+      <p>
+        L’objectif est de déployer les principaux rôles
+        de Windows Server pour organiser les identités,
+        attribuer les paramètres réseau et administrer
+        les accès aux ressources.
+      </p>
+    </section>
+
+    <section class="scolaire-section" aria-labelledby="scolaire-identites">
+      <h2 id="scolaire-identites">Serveur et gestion des identités</h2>
+
+      <ul>
+        <li>
+          Installation de Windows Server 2022
+          dans une machine virtuelle VMware.
+        </li>
+        <li>
+          Configuration de l’adresse IP statique,
+          de la passerelle et des paramètres DNS.
+        </li>
+        <li>
+          Installation d’Active Directory et création
+          d’une nouvelle forêt.
+        </li>
+        <li>
+          Création de comptes utilisateurs dans
+          l’annuaire du domaine.
+        </li>
+        <li>
+          Mise en place de stratégies de groupe,
+          avec un exemple de déploiement de Firefox.
+        </li>
+      </ul>
+    </section>
+
+    <section class="scolaire-section" aria-labelledby="scolaire-services">
+      <h2 id="scolaire-services">Services réseau et applicatifs</h2>
+
+      <p>Le rapport présente également les configurations suivantes :</p>
+
+      <ul>
+        <li>
+          DHCP : attribution automatique des paramètres
+          réseau aux postes clients.
+        </li>
+        <li>
+          DNS : gestion des zones, des enregistrements
+          et des redirecteurs.
+        </li>
+        <li>
+          IIS : configuration des services web et FTP.
+        </li>
+        <li>
+          Services Bureau à distance : configuration
+          de l’accès distant.
+        </li>
+        <li>
+          NTP : configuration de la synchronisation de l’heure.
+        </li>
+      </ul>
+    </section>
+
+    <section class="scolaire-section" aria-labelledby="scolaire-ressources">
+      <h2 id="scolaire-ressources">Fichiers, stockage et protection</h2>
+
+      <ul>
+        <li>
+          Gestion des dossiers partagés et des permissions NTFS.
+        </li>
+        <li>
+          Configuration des quotas sur le serveur de fichiers.
+        </li>
+        <li>
+          Gestion des partitions et du stockage.
+        </li>
+        <li>
+          Planification des sauvegardes.
+        </li>
+        <li>
+          Configuration de règles du pare-feu Windows.
+        </li>
+      </ul>
+    </section>
+
+    <section class="scolaire-section" aria-labelledby="scolaire-suivi">
+      <h2 id="scolaire-suivi">Suivi et administration</h2>
+
+      <p>
+        Le projet aborde la surveillance des performances
+        et l’analyse des journaux d’événements.
+        Ces outils permettent d’observer le fonctionnement
+        du serveur et de rechercher l’origine d’incidents.
+      </p>
+    </section>
+
+    <section class="scolaire-section" aria-labelledby="scolaire-competences">
+      <h2 id="scolaire-competences">Compétences mobilisées</h2>
+
+      <ul>
+        <li>Déployer un serveur dans un environnement virtualisé.</li>
+        <li>Administrer un annuaire et des comptes utilisateurs.</li>
+        <li>Configurer des services DNS et DHCP.</li>
+        <li>Gérer des stratégies de groupe.</li>
+        <li>Administrer les accès aux fichiers et le stockage.</li>
+        <li>Configurer des services applicatifs.</li>
+        <li>Documenter les configurations avec des captures.</li>
+      </ul>
+    </section>
+
+    <section class="scolaire-section" aria-labelledby="scolaire-bilan">
+      <h2 id="scolaire-bilan">Bilan</h2>
+
+      <p>
+        Ce projet rassemble plusieurs tâches d’administration
+        Windows Server dans un même environnement.
+        Il m’a permis de travailler sur les liens entre
+        l’annuaire, les services réseau, les stratégies
+        et les ressources partagées.
+      </p>
+
+      <p>
+        Pour compléter la documentation, des essais depuis
+        un poste client et un test de restauration permettraient
+        d’illustrer la validation des services et des sauvegardes.
+      </p>
+    </section>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>

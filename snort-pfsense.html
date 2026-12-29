@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snort et pfSense | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .snort-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .snort-retour {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #ff6565;
+    }
+
+    .snort-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .snort-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.2;
+    }
+
+    .snort-page p,
+    .snort-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .snort-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .snort-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .snort-section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .snort-section h2 {
+      margin: 0 0 18px;
+      font-size: 25px;
+    }
+
+    .snort-section li {
+      margin-bottom: 12px;
+    }
+
+    .snort-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a class="actif" href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One — 2025–2026</a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="snort-page">
+    <a class="snort-retour" href="e5.html">
+      Retour aux projets E5
+    </a>
+
+    <section class="snort-intro" aria-labelledby="titre-snort">
+      <span class="numero">E5 / DÉTECTION DES INTRUSIONS</span>
+      <h1 id="titre-snort">Snort et pfSense</h1>
+
+      <p>
+        Installation et configuration de Snort sur pfSense
+        pour ajouter une fonction de détection des intrusions
+        à l’infrastructure réseau.
+      </p>
+
+      <ul class="snort-tags" aria-label="Technologies du projet">
+        <li>pfSense</li>
+        <li>Snort</li>
+        <li>IDS</li>
+        <li>Interface WAN</li>
+        <li>Règles de détection</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="Documents/E5-Snort-pfSense.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Consulter le rapport PDF
+      </a>
+    </section>
+
+    <section class="snort-section" aria-labelledby="snort-contexte">
+      <h2 id="snort-contexte">Contexte et besoins</h2>
+
+      <p>
+        L’infrastructure dispose déjà d’un pare-feu pfSense
+        pour gérer les connexions et les règles de filtrage.
+        Le projet consiste à compléter cette protection
+        avec un outil d’analyse du trafic et de détection
+        des activités suspectes.
+      </p>
+
+      <p>
+        Les besoins portent sur la surveillance du réseau,
+        la génération d’alertes et la consultation
+        des événements depuis l’interface pfSense.
+      </p>
+    </section>
+
+    <section class="snort-section" aria-labelledby="snort-etapes">
+      <h2 id="snort-etapes">Ce que j’ai réalisé</h2>
+
+      <ol>
+        <li>
+          Installation du paquet Snort depuis
+          le gestionnaire de paquets pfSense.
+        </li>
+        <li>
+          Configuration des sources de règles
+          et des paramètres de mise à jour.
+        </li>
+        <li>
+          Activation de Snort sur l’interface WAN.
+        </li>
+        <li>
+          Configuration des paramètres de détection,
+          d’alerte et de blocage présentés dans le rapport.
+        </li>
+        <li>
+          Consultation des rubriques Alerts et Blocked
+          pour le suivi des événements.
+        </li>
+      </ol>
+    </section>
+
+    <section class="snort-section" aria-labelledby="snort-resultat">
+      <h2 id="snort-resultat">Résultat documenté</h2>
+
+      <p>
+        Les captures montrent le service Snort actif
+        sur l’interface WAN, en mode Legacy,
+        ainsi que les écrans de consultation des alertes
+        et des hôtes bloqués.
+      </p>
+
+      <p>
+        Elles présentent la mise en place de l’outil,
+        mais ne montrent pas encore d’événement permettant
+        de confirmer une détection ou un blocage effectif.
+      </p>
+    </section>
+
+    <section class="snort-section" aria-labelledby="snort-competences">
+      <h2 id="snort-competences">Compétences mobilisées</h2>
+
+      <ul>
+        <li>Installer un paquet complémentaire sur pfSense.</li>
+        <li>Configurer une interface de surveillance Snort.</li>
+        <li>Gérer les règles et leurs mises à jour.</li>
+        <li>Configurer les options d’alerte et de blocage.</li>
+        <li>Consulter les outils de suivi des événements.</li>
+        <li>Documenter une configuration de sécurité réseau.</li>
+      </ul>
+    </section>
+
+    <section class="snort-section" aria-labelledby="snort-bilan">
+      <h2 id="snort-bilan">Bilan et prochaines validations</h2>
+
+      <p>
+        Ce projet m’a permis de découvrir l’intégration
+        d’un outil de détection des intrusions au pare-feu
+        et le rôle des signatures dans l’analyse du trafic.
+      </p>
+
+      <p>
+        Pour compléter la validation, il reste à documenter
+        un test contrôlé dans le laboratoire, la règle
+        déclenchée et l’alerte correspondante, puis à vérifier
+        le comportement du blocage lorsqu’il est activé.
+      </p>
+    </section>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>

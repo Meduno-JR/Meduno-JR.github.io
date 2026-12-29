@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenVPN et pfSense | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .vpn-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .vpn-retour {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #ff6565;
+    }
+
+    .vpn-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .vpn-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+    }
+
+    .vpn-page p,
+    .vpn-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .vpn-intro > p {
+      max-width: 750px;
+    }
+
+    .vpn-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .vpn-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .vpn-section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .vpn-section h2 {
+      margin: 0 0 18px;
+      font-size: 25px;
+    }
+
+    .vpn-section li {
+      margin-bottom: 10px;
+    }
+
+    .vpn-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a class="actif" href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One — 2025–2026</a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="vpn-page">
+    <a class="vpn-retour" href="e5.html">
+      Retour aux projets E5
+    </a>
+
+    <section class="vpn-intro" aria-labelledby="titre-vpn">
+      <span class="numero">E5 / ACCÈS DISTANT SÉCURISÉ</span>
+      <h1 id="titre-vpn">OpenVPN et pfSense</h1>
+
+      <p>
+        Configuration d’un serveur OpenVPN sur pfSense
+        pour préparer un accès distant chiffré
+        aux ressources du réseau interne.
+      </p>
+
+      <ul class="vpn-tags" aria-label="Technologies du projet">
+        <li>pfSense</li>
+        <li>OpenVPN</li>
+        <li>Certificats</li>
+        <li>Pare-feu</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="Documents/E5_OpenVPN-PFSense.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Consulter le rapport PDF
+      </a>
+    </section>
+
+    <section class="vpn-section" aria-labelledby="vpn-contexte">
+      <h2 id="vpn-contexte">Contexte et besoins</h2>
+      <p>
+        Le projet répond au besoin d’accéder aux ressources
+        internes depuis l’extérieur, notamment pour le
+        télétravail et les interventions techniques.
+        Le pare-feu pfSense est déjà installé, mais
+        aucun accès VPN n’est initialement configuré.
+      </p>
+      <p>
+        La solution retenue est un VPN client-à-site :
+        un poste distant établit un tunnel chiffré
+        vers le réseau de l’entreprise.
+      </p>
+    </section>
+
+    <section class="vpn-section" aria-labelledby="vpn-etapes">
+      <h2 id="vpn-etapes">Ce que j’ai réalisé</h2>
+      <ol>
+        <li>
+          Création d’une autorité de certification interne
+          dans pfSense.
+        </li>
+        <li>
+          Génération du certificat destiné au serveur OpenVPN.
+        </li>
+        <li>
+          Création d’un utilisateur VPN dédié
+          et association d’un certificat.
+        </li>
+        <li>
+          Configuration du serveur OpenVPN
+          pour l’accès distant.
+        </li>
+        <li>
+          Définition d’un réseau de tunnel
+          et des paramètres de chiffrement.
+        </li>
+        <li>
+          Configuration des règles de pare-feu
+          présentées dans le rapport.
+        </li>
+      </ol>
+    </section>
+
+    <section class="vpn-section" aria-labelledby="vpn-validation">
+      <h2 id="vpn-validation">État de la réalisation</h2>
+      <p>
+        Le rapport documente la configuration du serveur,
+        des certificats, de l’utilisateur et des règles
+        de pare-feu dans pfSense.
+      </p>
+      <p>
+        Pour compléter la validation, il reste à documenter
+        une connexion depuis un client extérieur,
+        l’établissement du tunnel et l’accès
+        à une ressource interne autorisée.
+      </p>
+    </section>
+
+    <section class="vpn-section" aria-labelledby="vpn-competences">
+      <h2 id="vpn-competences">Compétences mobilisées</h2>
+      <ul>
+        <li>Administrer un pare-feu pfSense.</li>
+        <li>Configurer un service d’accès distant OpenVPN.</li>
+        <li>Créer une autorité de certification et des certificats.</li>
+        <li>Gérer un utilisateur destiné à l’accès VPN.</li>
+        <li>Configurer des règles de filtrage réseau.</li>
+        <li>Documenter une procédure technique.</li>
+      </ul>
+    </section>
+
+    <section class="vpn-section" aria-labelledby="vpn-bilan">
+      <h2 id="vpn-bilan">Bilan et améliorations</h2>
+      <p>
+        Ce projet m’a permis de travailler sur les composants
+        nécessaires à un accès VPN : certificats,
+        authentification, serveur et filtrage réseau.
+      </p>
+      <p>
+        Les prochaines vérifications portent sur la cohérence
+        entre le port d’écoute du serveur et les règles
+        du pare-feu, puis sur des essais de connexion
+        et de contrôle des accès depuis un poste distant.
+      </p>
+    </section>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active Directory | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .ad-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .ad-retour {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #ff6565;
+    }
+
+    .ad-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .ad-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.2;
+    }
+
+    .ad-page p,
+    .ad-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .ad-intro > p {
+      max-width: 750px;
+    }
+
+    .ad-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .ad-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .ad-section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .ad-section h2 {
+      margin: 0 0 18px;
+      font-size: 25px;
+    }
+
+    .ad-section li {
+      margin-bottom: 10px;
+    }
+
+    .ad-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a class="actif" href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One — 2025–2026</a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="ad-page">
+    <a class="ad-retour" href="e5.html">
+      Retour aux projets E5
+    </a>
+
+    <section class="ad-intro" aria-labelledby="titre-ad">
+      <span class="numero">E5 / ANNUAIRE ET SERVICES DNS</span>
+
+      <h1 id="titre-ad">
+        Active Directory — Contrôleur de domaine
+      </h1>
+
+      <p>
+        Déploiement d’un contrôleur de domaine sous
+        Windows Server 2022 et configuration du service DNS
+        pour préparer une administration centralisée
+        des utilisateurs et des postes.
+      </p>
+
+      <ul class="ad-tags" aria-label="Technologies du projet">
+        <li>Windows Server 2022</li>
+        <li>VMware</li>
+        <li>AD DS</li>
+        <li>DNS</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="Documents/E5_AD-DC.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Consulter le rapport PDF
+      </a>
+    </section>
+
+    <section class="ad-section" aria-labelledby="ad-contexte">
+      <h2 id="ad-contexte">Contexte et besoins</h2>
+      <p>
+        Dans le contexte du projet, les ordinateurs fonctionnent
+        en groupe de travail, avec des comptes locaux.
+        Cette organisation impose une administration
+        individuelle des postes et des autorisations.
+      </p>
+      <p>
+        L’objectif est de mettre en place un domaine
+        Active Directory pour préparer la centralisation
+        de l’authentification et de la gestion du parc.
+      </p>
+    </section>
+
+    <section class="ad-section" aria-labelledby="ad-etapes">
+      <h2 id="ad-etapes">Ce que j’ai réalisé</h2>
+      <ol>
+        <li>
+          Création et configuration d’une machine virtuelle,
+          puis installation de Windows Server 2022.
+        </li>
+        <li>
+          Installation de VMware Tools.
+        </li>
+        <li>
+          Installation des rôles Services de domaine
+          Active Directory (AD DS) et Serveur DNS.
+        </li>
+        <li>
+          Promotion du serveur en contrôleur de domaine
+          et création d’une nouvelle forêt :
+          momotech.local.
+        </li>
+        <li>
+          Création d’une zone de recherche DNS inversée.
+        </li>
+        <li>
+          Ajout des enregistrements DNS du domaine.
+        </li>
+        <li>
+          Configuration de redirecteurs DNS pour
+          la résolution des noms externes.
+        </li>
+        <li>
+          Configuration de l’adresse IP statique
+          et des paramètres DNS du serveur.
+        </li>
+      </ol>
+    </section>
+
+    <section class="ad-section" aria-labelledby="ad-resultat">
+      <h2 id="ad-resultat">Résultat documenté</h2>
+      <p>
+        Le rapport présente le déploiement du domaine
+        momotech.local et la configuration des services
+        DNS associés. Les captures illustrent notamment
+        la promotion du serveur et l’ouverture d’une session
+        avec le compte administrateur du domaine.
+      </p>
+      <p>
+        Cette infrastructure constitue la base nécessaire
+        pour intégrer des postes clients et organiser
+        les comptes et les ressources du domaine.
+      </p>
+    </section>
+
+    <section class="ad-section" aria-labelledby="ad-competences">
+      <h2 id="ad-competences">Compétences mobilisées</h2>
+      <ul>
+        <li>Installer un serveur dans un environnement virtualisé.</li>
+        <li>Déployer les rôles AD DS et DNS.</li>
+        <li>Créer une forêt et un domaine Active Directory.</li>
+        <li>Configurer des zones et des enregistrements DNS.</li>
+        <li>Configurer des redirecteurs DNS.</li>
+        <li>Définir les paramètres réseau d’un serveur.</li>
+        <li>Documenter les étapes de déploiement.</li>
+      </ul>
+    </section>
+
+    <section class="ad-section" aria-labelledby="ad-bilan">
+      <h2 id="ad-bilan">Bilan et prolongements</h2>
+      <p>
+        Ce projet m’a permis de travailler sur le déploiement
+        d’un contrôleur de domaine et sur les services DNS
+        qui accompagnent son fonctionnement.
+      </p>
+      <p>
+        Les unités d’organisation, les utilisateurs,
+        les groupes, l’intégration des postes clients
+        et les GPO figurent dans les objectifs du rapport.
+        Leur mise en œuvre n’est pas détaillée dans
+        les étapes présentées ici.
+      </p>
+    </section>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>

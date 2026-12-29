@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proxmox | Mouhamed Diallo</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .proxmox-page {
+      padding-top: 45px;
+      padding-bottom: 70px;
+    }
+
+    .proxmox-retour {
+      display: inline-block;
+      margin-bottom: 32px;
+      color: #ff6565;
+    }
+
+    .proxmox-intro {
+      padding-bottom: 35px;
+      border-bottom: 1px solid #ffffff15;
+    }
+
+    .proxmox-intro h1 {
+      margin: 12px 0 20px;
+      font-size: clamp(30px, 4vw, 44px);
+      line-height: 1.2;
+    }
+
+    .proxmox-page p,
+    .proxmox-page li {
+      color: #bcbcbc;
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    .proxmox-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .proxmox-tags li {
+      padding: 6px 14px;
+      border: 1px solid #ff303035;
+      border-radius: 20px;
+      color: #ff8585;
+      font-size: 14px;
+    }
+
+    .proxmox-section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ffffff10;
+    }
+
+    .proxmox-section h2 {
+      margin: 0 0 18px;
+      font-size: 25px;
+    }
+
+    .proxmox-section li {
+      margin-bottom: 12px;
+    }
+
+    .proxmox-page .bouton {
+      display: inline-block;
+      margin: 8px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <header class="entete">
+    <a class="logo" href="index.html">
+      <span>m</span>ouhamed.
+    </a>
+
+    <nav class="navigation" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">À propos</a>
+      <a href="certifications.html">Certifications</a>
+      <a class="actif" href="e5.html">E5</a>
+      <a href="projet-one.html">Projet One — 2025–2026</a>
+      <a href="veille.html">Veille technologique</a>
+      <a href="e6.html">E6</a>
+      <a href="cv-builder.html">CV Builder</a>
+    </nav>
+  </header>
+
+  <main class="proxmox-page">
+    <a class="proxmox-retour" href="e5.html">
+      Retour aux projets E5
+    </a>
+
+    <section class="proxmox-intro" aria-labelledby="titre-proxmox">
+      <span class="numero">E5 / VIRTUALISATION — 2026–2027</span>
+      <h1 id="titre-proxmox">Infrastructure virtuelle avec Proxmox</h1>
+
+      <p>
+        Installation de Proxmox VE et création d’une machine
+        virtuelle Windows 10 pour construire les premières
+        bases d’un environnement réseau pédagogique.
+      </p>
+
+      <ul class="proxmox-tags" aria-label="Technologies du projet">
+        <li>Proxmox VE 8.4</li>
+        <li>Virtualisation</li>
+        <li>Windows 10</li>
+        <li>Bridge vmbr0</li>
+      </ul>
+
+      <a class="bouton principal"
+         href="Documents/E5-Proxmox.pdf"
+         target="_blank"
+         rel="noopener noreferrer">
+        Consulter le rapport PDF
+      </a>
+    </section>
+
+    <section class="proxmox-section" aria-labelledby="proxmox-contexte">
+      <h2 id="proxmox-contexte">Contexte et objectifs</h2>
+
+      <p>
+        Dans le cadre de mon BTS SIO option SISR,
+        ce projet vise à préparer un laboratoire permettant
+        de simuler un petit réseau d’entreprise
+        sur un même ordinateur.
+      </p>
+
+      <p>
+        Le cahier des charges prévoit un serveur,
+        des postes clients et une communication entre
+        les machines. Le travail présenté dans ce rapport
+        porte sur l’installation de l’hyperviseur
+        et le déploiement d’un premier poste Windows.
+      </p>
+    </section>
+
+    <section class="proxmox-section" aria-labelledby="proxmox-etapes">
+      <h2 id="proxmox-etapes">Ce que j’ai réalisé</h2>
+
+      <ol>
+        <li>
+          Démarrage depuis l’image ISO de Proxmox VE 8.4
+          et lancement de l’installation graphique.
+        </li>
+        <li>
+          Configuration des paramètres nécessaires
+          à l’installation de l’hyperviseur.
+        </li>
+        <li>
+          Création d’une machine virtuelle depuis
+          l’interface web de Proxmox.
+        </li>
+        <li>
+          Attribution des ressources de la VM :
+          processeur, mémoire et stockage.
+        </li>
+        <li>
+          Configuration de la connexion réseau virtuelle
+          via le bridge vmbr0.
+        </li>
+        <li>
+          Montage de l’image ISO de Windows 10
+          et installation du système.
+        </li>
+        <li>
+          Création d’un compte local et ouverture
+          du bureau Windows.
+        </li>
+      </ol>
+    </section>
+
+    <section class="proxmox-section" aria-labelledby="proxmox-resultat">
+      <h2 id="proxmox-resultat">Résultat obtenu</h2>
+
+      <p>
+        Le rapport présente la création de la machine
+        virtuelle et les étapes d’installation de Windows 10.
+        L’affichage du bureau confirme le démarrage
+        du système invité.
+      </p>
+
+      <p>
+        Cette première machine constitue une base
+        pour poursuivre la construction du laboratoire.
+        Les échanges entre plusieurs VM et l’accès
+        à un service partagé restent à documenter.
+      </p>
+    </section>
+
+    <section class="proxmox-section"
+             aria-labelledby="proxmox-competences">
+      <h2 id="proxmox-competences">Compétences mobilisées</h2>
+
+      <ul>
+        <li>Installer un hyperviseur Proxmox VE.</li>
+        <li>Administrer une machine virtuelle depuis l’interface web.</li>
+        <li>Attribuer des ressources CPU, mémoire et stockage.</li>
+        <li>Configurer une interface réseau virtuelle.</li>
+        <li>Installer un système d’exploitation depuis une image ISO.</li>
+        <li>Documenter les étapes du déploiement.</li>
+      </ul>
+    </section>
+
+    <section class="proxmox-section" aria-labelledby="proxmox-bilan">
+      <h2 id="proxmox-bilan">Bilan et prolongements</h2>
+
+      <p>
+        Ce projet m’a permis de travailler sur les bases
+        de la virtualisation : installation de l’hyperviseur,
+        création d’une VM, configuration des ressources
+        et déploiement d’un système invité.
+      </p>
+
+      <p>
+        Les prochaines étapes seraient d’ajouter une VM
+        serveur et d’autres clients, de vérifier
+        leur communication et de tester l’accès
+        à un service du laboratoire.
+      </p>
+    </section>
+  </main>
+
+  <footer>Mouhamed Diallo · Portfolio</footer>
+</body>
+</html>
